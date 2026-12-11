@@ -1,4 +1,4 @@
-print("Hello, git!")
+print("Версия из второй ветки")
 
 
 def greet(name):
